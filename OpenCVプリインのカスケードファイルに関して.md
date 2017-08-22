@@ -12,5 +12,7 @@ OpenCVではすでに作成済みのカスケードファイルがいくつか�
 
 ## 実行サンプル
 ```
-
+https://github.com/takahiro-777/img_tutorial/blob/master/module_tutorial/OpenCV/Cascade/FaceDetection.ipynb
+-> 顔認識に関して
+-> "haarcascade_frontalface_default.xml"と"haarcascade_eye.xml"を使用
 ```
